@@ -1,0 +1,61 @@
+QWidget {
+    background-color: #0b0f1a;
+    color: #ffffff;
+    font-family: "Segoe UI";
+}
+
+/* STATUS */
+#statusLabel {
+    font-size: 14px;
+    color: #00ffa6;
+    margin-top: 10px;
+}
+
+/* CHAT DISPLAY */
+#chatDisplay {
+    background-color: rgba(20, 25, 40, 0.85);
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #1f2a44;
+}
+
+/* INPUT */
+#commandInput {
+    background-color: rgba(20, 25, 40, 0.9);
+    border: 1px solid #1f2a44;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+/* MIC BUTTON */
+#micButton {
+    border-radius: 50px;
+    background-color: qradialgradient(
+        cx:0.5, cy:0.5, radius:0.5,
+        fx:0.5, fy:0.5,
+        stop:0 #00ffa6,
+        stop:1 #005f4a
+    );
+    border: 2px solid #00ffa6;
+}
+
+/* HOVER GLOW */
+#micButton:hover {
+    border: 3px solid #00ffa6;
+}
+#sendButton {
+    background-color: #00ffa6;
+    color: #000;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#sendButton:hover {
+    background-color: #00cc84;
+}
+WaveWidget {
+    background-color: rgba(20, 25, 40, 0.9);
+    border-radius: 15px;
+    border: 1px solid #1f2a44;
+}
